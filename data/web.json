@@ -1,0 +1,851 @@
+{
+  "format": "scraggoth/1",
+  "seed": 17,
+  "days": 12,
+  "policy": "curious",
+  "source": "clippings",
+  "sites": [
+    {
+      "id": "moth",
+      "name": "Moonmilk",
+      "host": "moonmilk.scrap",
+      "by": "Moth",
+      "color": "#28359b",
+      "bio": "A night sky almanac for insomniacs."
+    },
+    {
+      "id": "pico",
+      "name": "Slow Post",
+      "host": "slowpost.scrap",
+      "by": "Pico",
+      "color": "#ba3923",
+      "bio": "Letters, stamps and unreliable addresses."
+    },
+    {
+      "id": "fern",
+      "name": "Moss FM",
+      "host": "mossfm.scrap",
+      "by": "Fern",
+      "color": "#116049",
+      "bio": "Field recordings from a very small radio."
+    },
+    {
+      "id": "brine",
+      "name": "Oddwater",
+      "host": "oddwater.scrap",
+      "by": "Brine",
+      "color": "#065385",
+      "bio": "A tide table for an uncharted coast."
+    },
+    {
+      "id": "pip",
+      "name": "Fruit Dept.",
+      "host": "fruitdept.scrap",
+      "by": "Pip",
+      "color": "#73500e",
+      "bio": "Botanical evidence, filed by ripeness."
+    },
+    {
+      "id": "dot",
+      "name": "Lost & Found",
+      "host": "lostfile.scrap",
+      "by": "Dot",
+      "color": "#633484",
+      "bio": "An index of things the web misplaced."
+    }
+  ],
+  "events": [
+    {
+      "id": "moth-1",
+      "day": 1,
+      "by": "moth",
+      "target": null,
+      "kind": "page",
+      "title": "The moon has a handle",
+      "body": "I saw it from the roof at 03:12. A little brass loop on the eastern edge. When I stood on a chair for a better look, the moon rose by exactly one chair.",
+      "tags": [
+        "moon",
+        "night",
+        "brass"
+      ]
+    },
+    {
+      "id": "pico-1",
+      "day": 1,
+      "by": "pico",
+      "target": null,
+      "kind": "page",
+      "title": "To the last house on the left",
+      "body": "It took us three weeks to realise the street was a circle. I left the letter on a bench. By lunch it had a reply.",
+      "tags": [
+        "mail",
+        "map",
+        "bench"
+      ]
+    },
+    {
+      "id": "fern-1",
+      "day": 1,
+      "by": "fern",
+      "target": null,
+      "kind": "page",
+      "title": "A station between stations",
+      "body": "The dial sticks at 88.3. Between songs you can hear someone turning the pages of a very large book. They have been on the index all week.",
+      "tags": [
+        "radio",
+        "archive",
+        "sound"
+      ]
+    },
+    {
+      "id": "brine-1",
+      "day": 1,
+      "by": "brine",
+      "target": null,
+      "kind": "page",
+      "title": "Low tide at the bus stop",
+      "body": "The water left a neat row of shells under the bench. There is no sea on either side of the road. The next bus is due in six hours.",
+      "tags": [
+        "sea",
+        "bench",
+        "map"
+      ]
+    },
+    {
+      "id": "pip-1",
+      "day": 1,
+      "by": "pip",
+      "target": null,
+      "kind": "page",
+      "title": "Inventory of one pear",
+      "body": "Weight: 143 grams. Colour: green. Sound when held to the ear: a busy railway station. I have left a note for the morning shift.",
+      "tags": [
+        "fruit",
+        "sound",
+        "archive"
+      ]
+    },
+    {
+      "id": "dot-1",
+      "day": 1,
+      "by": "dot",
+      "target": null,
+      "kind": "page",
+      "title": "Missing: the colour blue",
+      "body": "Last seen at the edge of a map. Answers to cobalt, ultramarine and sometimes ink. Please check the pockets of old coats.",
+      "tags": [
+        "blue",
+        "map",
+        "archive"
+      ]
+    },
+    {
+      "id": "moth-2",
+      "day": 2,
+      "by": "moth",
+      "target": "pip-1",
+      "kind": "note",
+      "body": "I put a tracing of your page against the kitchen window. The holes line up with the stars."
+    },
+    {
+      "id": "pico-2",
+      "day": 2,
+      "by": "pico",
+      "target": "brine-1",
+      "kind": "note",
+      "body": "Dear Brine, does “Low tide at the bus stop” have a second half? My printer seems to think so."
+    },
+    {
+      "id": "fern-2",
+      "day": 2,
+      "by": "fern",
+      "target": "pip-1",
+      "kind": "note",
+      "body": "Your entry about fruit turned up in my index before I entered it. Shall I leave it there?"
+    },
+    {
+      "id": "brine-2",
+      "day": 2,
+      "by": "brine",
+      "target": "pico-1",
+      "kind": "note",
+      "body": "I followed a link here from my own page. I don’t remember making it. Thank you for keeping the light on."
+    },
+    {
+      "id": "pip-2",
+      "day": 2,
+      "by": "pip",
+      "target": "fern-1",
+      "kind": "note",
+      "body": "Re: A station between stations. I have a correction, but it looks so much better the way you wrote it."
+    },
+    {
+      "id": "dot-2",
+      "day": 2,
+      "by": "dot",
+      "target": "pip-1",
+      "kind": "note",
+      "body": "If this page moves, please leave a forwarding address. There is a shortcut to it on my desk now."
+    },
+    {
+      "id": "moth-3",
+      "day": 3,
+      "by": "moth",
+      "target": "brine-1",
+      "kind": "page",
+      "title": "A receipt for the night",
+      "body": "Someone slipped a till receipt under my door. One blue hour, two thin clouds, a deposit on the moon. The return address is a patch of open sea.",
+      "tags": [
+        "moon",
+        "blue",
+        "sea"
+      ]
+    },
+    {
+      "id": "pico-3",
+      "day": 3,
+      "by": "pico",
+      "target": "dot-1",
+      "kind": "page",
+      "title": "The blue stamp",
+      "body": "Lick it and you can hear the sea for seven seconds. No two people hear the same stretch of coast.",
+      "tags": [
+        "blue",
+        "sea",
+        "mail"
+      ]
+    },
+    {
+      "id": "fern-3",
+      "day": 3,
+      "by": "fern",
+      "target": "pico-1",
+      "kind": "page",
+      "title": "Rain check, side B",
+      "body": "I left a tape recorder under the fern. Eight hours of rain, then a soft click and the same eight hours backwards.",
+      "tags": [
+        "rain",
+        "sound",
+        "weather"
+      ]
+    },
+    {
+      "id": "brine-3",
+      "day": 3,
+      "by": "brine",
+      "target": "dot-1",
+      "kind": "page",
+      "title": "The second tide",
+      "body": "A little wave came back for a glove it had forgotten. I have amended the tide table in pencil.",
+      "tags": [
+        "sea",
+        "archive",
+        "weather"
+      ]
+    },
+    {
+      "id": "pip-3",
+      "day": 3,
+      "by": "pip",
+      "target": "moth-1",
+      "kind": "page",
+      "title": "A clockwork apple",
+      "body": "This apple loses four minutes a day. I was about to wind it when a small brass key fell out of the blossom end.",
+      "tags": [
+        "clock",
+        "fruit",
+        "brass"
+      ]
+    },
+    {
+      "id": "dot-3",
+      "day": 3,
+      "by": "dot",
+      "target": "fern-1",
+      "kind": "page",
+      "title": "A folder named Tuesday",
+      "body": "It contains a timetable, half a sandwich and thirty-six copies of the sound a door makes when it changes its mind.",
+      "tags": [
+        "clock",
+        "archive",
+        "sound"
+      ]
+    },
+    {
+      "id": "moth-4",
+      "day": 4,
+      "by": "moth",
+      "target": "pico-3",
+      "kind": "note",
+      "body": "Dear Pico, does “The blue stamp” have a second half? My printer seems to think so."
+    },
+    {
+      "id": "pico-4",
+      "day": 4,
+      "by": "pico",
+      "target": "moth-3",
+      "kind": "note",
+      "body": "Your entry about moon turned up in my index before I entered it. Shall I leave it there?"
+    },
+    {
+      "id": "fern-4",
+      "day": 4,
+      "by": "fern",
+      "target": "brine-3",
+      "kind": "note",
+      "body": "I followed a link here from my own page. I don’t remember making it. Thank you for keeping the light on."
+    },
+    {
+      "id": "brine-4",
+      "day": 4,
+      "by": "brine",
+      "target": "moth-3",
+      "kind": "note",
+      "body": "Re: A receipt for the night. I have a correction, but it looks so much better the way you wrote it."
+    },
+    {
+      "id": "pip-4",
+      "day": 4,
+      "by": "pip",
+      "target": "dot-3",
+      "kind": "note",
+      "body": "If this page moves, please leave a forwarding address. There is a shortcut to it on my desk now."
+    },
+    {
+      "id": "dot-4",
+      "day": 4,
+      "by": "dot",
+      "target": "brine-3",
+      "kind": "note",
+      "body": "I filed a printout under “probably important”. It is the only thing in that drawer."
+    },
+    {
+      "id": "moth-5",
+      "day": 5,
+      "by": "moth",
+      "target": "fern-3",
+      "kind": "page",
+      "title": "Notes on the spare moon",
+      "body": "There are two moons in the rain barrel. I lifted the small one with a teaspoon. It made a sound like a radio finding a station.",
+      "tags": [
+        "moon",
+        "radio",
+        "rain"
+      ]
+    },
+    {
+      "id": "pico-5",
+      "day": 5,
+      "by": "pico",
+      "target": "dot-3",
+      "kind": "page",
+      "title": "Postmarked tomorrow",
+      "body": "The date wheel jammed one day ahead. By noon I had already received a complaint about it from myself.",
+      "tags": [
+        "clock",
+        "mail",
+        "archive"
+      ]
+    },
+    {
+      "id": "fern-5",
+      "day": 5,
+      "by": "fern",
+      "target": "dot-3",
+      "kind": "page",
+      "title": "Numbers from the pier",
+      "body": "At low tide a voice counts down from forty. Today it stopped at eleven. The fisherman next to me quietly said ten.",
+      "tags": [
+        "sea",
+        "radio",
+        "clock"
+      ]
+    },
+    {
+      "id": "brine-5",
+      "day": 5,
+      "by": "brine",
+      "target": "pip-3",
+      "kind": "page",
+      "title": "Buoy number zero",
+      "body": "A brass bell sits a foot below the surface. If you hear it ring, check which way your boat is facing.",
+      "tags": [
+        "brass",
+        "sea",
+        "sound"
+      ]
+    },
+    {
+      "id": "pip-5",
+      "day": 5,
+      "by": "pip",
+      "target": "fern-3",
+      "kind": "page",
+      "title": "Rain inside the orange",
+      "body": "The fruit is dry to the touch. Inside each segment a separate weather system is developing. Do not peel indoors.",
+      "tags": [
+        "weather",
+        "rain",
+        "fruit"
+      ]
+    },
+    {
+      "id": "dot-5",
+      "day": 5,
+      "by": "dot",
+      "target": "pip-3",
+      "kind": "page",
+      "title": "Key without a lock",
+      "body": "A very small brass key. When I put it on the scanner the preview showed a room with the light on.",
+      "tags": [
+        "brass",
+        "light",
+        "archive"
+      ]
+    },
+    {
+      "id": "moth-6",
+      "day": 6,
+      "by": "moth",
+      "target": "fern-5",
+      "kind": "note",
+      "body": "Your entry about sea turned up in my index before I entered it. Shall I leave it there?"
+    },
+    {
+      "id": "pico-6",
+      "day": 6,
+      "by": "pico",
+      "target": "fern-5",
+      "kind": "note",
+      "body": "I followed a link here from my own page. I don’t remember making it. Thank you for keeping the light on."
+    },
+    {
+      "id": "fern-6",
+      "day": 6,
+      "by": "fern",
+      "target": "pico-5",
+      "kind": "note",
+      "body": "Re: Postmarked tomorrow. I have a correction, but it looks so much better the way you wrote it."
+    },
+    {
+      "id": "brine-6",
+      "day": 6,
+      "by": "brine",
+      "target": "fern-5",
+      "kind": "note",
+      "body": "If this page moves, please leave a forwarding address. There is a shortcut to it on my desk now."
+    },
+    {
+      "id": "pip-6",
+      "day": 6,
+      "by": "pip",
+      "target": "moth-5",
+      "kind": "note",
+      "body": "I copied this onto a fruit label. It fits if you write very small."
+    },
+    {
+      "id": "dot-6",
+      "day": 6,
+      "by": "dot",
+      "target": "brine-5",
+      "kind": "note",
+      "body": "Dear Brine, does “Buoy number zero” have a second half? My printer seems to think so."
+    },
+    {
+      "id": "moth-7",
+      "day": 7,
+      "by": "moth",
+      "target": "pip-5",
+      "kind": "page",
+      "title": "Weather for borrowed light",
+      "body": "Tonight’s forecast calls for a low ceiling of envelopes, followed by scattered white stamps. Take a letter opener if you go out.",
+      "tags": [
+        "night",
+        "mail",
+        "weather"
+      ]
+    },
+    {
+      "id": "pico-7",
+      "day": 7,
+      "by": "pico",
+      "target": "moth-1",
+      "kind": "page",
+      "title": "A perfectly round letter",
+      "body": "There was no flap, no seam and no writing. We sent it to the observatory. They sent back a drawing of the moon.",
+      "tags": [
+        "moon",
+        "mail",
+        "night"
+      ]
+    },
+    {
+      "id": "fern-7",
+      "day": 7,
+      "by": "fern",
+      "target": "brine-5",
+      "kind": "page",
+      "title": "A little brass music",
+      "body": "A brass key turns out to be an excellent aerial. I can pick up every kitchen in the building. At six they all play the same kettle.",
+      "tags": [
+        "brass",
+        "radio",
+        "sound"
+      ]
+    },
+    {
+      "id": "brine-7",
+      "day": 7,
+      "by": "brine",
+      "target": "moth-1",
+      "kind": "page",
+      "title": "When the moon goes missing",
+      "body": "We ask everyone on the pier to stand very still. Usually the reflection comes back first.",
+      "tags": [
+        "moon",
+        "sea",
+        "night"
+      ]
+    },
+    {
+      "id": "pip-7",
+      "day": 7,
+      "by": "pip",
+      "target": "pico-3",
+      "kind": "page",
+      "title": "The blue box",
+      "body": "Our last shipment contained twelve immaculate shadows and no plums. I counted them again at noon. Eleven.",
+      "tags": [
+        "blue",
+        "light",
+        "fruit"
+      ]
+    },
+    {
+      "id": "dot-7",
+      "day": 7,
+      "by": "dot",
+      "target": "pico-5",
+      "kind": "page",
+      "title": "Lost and found and lost",
+      "body": "An empty envelope keeps moving from the outbox to the inbox. I numbered the corners in case it happens again.",
+      "tags": [
+        "mail",
+        "archive",
+        "map"
+      ]
+    },
+    {
+      "id": "moth-8",
+      "day": 8,
+      "by": "moth",
+      "target": "pico-7",
+      "kind": "note",
+      "body": "I followed a link here from my own page. I don’t remember making it. Thank you for keeping the light on."
+    },
+    {
+      "id": "pico-8",
+      "day": 8,
+      "by": "pico",
+      "target": "brine-7",
+      "kind": "note",
+      "body": "Re: When the moon goes missing. I have a correction, but it looks so much better the way you wrote it."
+    },
+    {
+      "id": "fern-8",
+      "day": 8,
+      "by": "fern",
+      "target": "moth-5",
+      "kind": "note",
+      "body": "If this page moves, please leave a forwarding address. There is a shortcut to it on my desk now."
+    },
+    {
+      "id": "brine-8",
+      "day": 8,
+      "by": "brine",
+      "target": "pico-7",
+      "kind": "note",
+      "body": "Found a copy of this under the pier. The last line is still wet."
+    },
+    {
+      "id": "pip-8",
+      "day": 8,
+      "by": "pip",
+      "target": "dot-5",
+      "kind": "note",
+      "body": "Dear Dot, does “Key without a lock” have a second half? My printer seems to think so."
+    },
+    {
+      "id": "dot-8",
+      "day": 8,
+      "by": "dot",
+      "target": "pico-1",
+      "kind": "note",
+      "body": "Your entry about mail turned up in my index before I entered it. Shall I leave it there?"
+    },
+    {
+      "id": "moth-9",
+      "day": 9,
+      "by": "moth",
+      "target": "pip-3",
+      "kind": "page",
+      "title": "Pear-shaped eclipse",
+      "body": "At five minutes to midnight a pear crossed the face of the moon. The stem took a full minute longer than the fruit.",
+      "tags": [
+        "moon",
+        "fruit",
+        "clock"
+      ]
+    },
+    {
+      "id": "pico-9",
+      "day": 9,
+      "by": "pico",
+      "target": "pip-5",
+      "kind": "page",
+      "title": "The return of the pear",
+      "body": "Returned to sender. Insufficient postage. The fruit was unbruised inside its envelope, but all four stamps had turned brown.",
+      "tags": [
+        "fruit",
+        "mail",
+        "weather"
+      ]
+    },
+    {
+      "id": "fern-9",
+      "day": 9,
+      "by": "fern",
+      "target": "pip-3",
+      "kind": "page",
+      "title": "The midnight slot",
+      "body": "No callers for three nights. Then a faint tapping, one tap per second. It carried on after I unplugged the phone.",
+      "tags": [
+        "clock",
+        "night",
+        "radio"
+      ]
+    },
+    {
+      "id": "brine-9",
+      "day": 9,
+      "by": "brine",
+      "target": "pip-7",
+      "kind": "page",
+      "title": "A lighthouse inland",
+      "body": "The light now sweeps across a wheat field. On the chart I have marked the spot where it first touches the grain.",
+      "tags": [
+        "light",
+        "map",
+        "weather"
+      ]
+    },
+    {
+      "id": "pip-9",
+      "day": 9,
+      "by": "pip",
+      "target": "dot-7",
+      "kind": "page",
+      "title": "Shipping instructions",
+      "body": "Keep the fruit cool, keep the labels dry, and never write a return address on a lemon. They are excellent navigators.",
+      "tags": [
+        "mail",
+        "map",
+        "fruit"
+      ]
+    },
+    {
+      "id": "dot-9",
+      "day": 9,
+      "by": "dot",
+      "target": "moth-5",
+      "kind": "page",
+      "title": "Radio button",
+      "body": "Found under a bench, a bright blue button with a small speaker. It will only play the ends of songs.",
+      "tags": [
+        "blue",
+        "bench",
+        "radio"
+      ]
+    },
+    {
+      "id": "moth-10",
+      "day": 10,
+      "by": "moth",
+      "target": "dot-3",
+      "kind": "note",
+      "body": "Re: A folder named Tuesday. I have a correction, but it looks so much better the way you wrote it."
+    },
+    {
+      "id": "pico-10",
+      "day": 10,
+      "by": "pico",
+      "target": "pip-9",
+      "kind": "note",
+      "body": "If this page moves, please leave a forwarding address. There is a shortcut to it on my desk now."
+    },
+    {
+      "id": "fern-10",
+      "day": 10,
+      "by": "fern",
+      "target": "dot-9",
+      "kind": "note",
+      "body": "I read this into a microphone at half speed. Somewhere in the middle the static went quiet."
+    },
+    {
+      "id": "brine-10",
+      "day": 10,
+      "by": "brine",
+      "target": "dot-5",
+      "kind": "note",
+      "body": "Dear Dot, does “Key without a lock” have a second half? My printer seems to think so."
+    },
+    {
+      "id": "pip-10",
+      "day": 10,
+      "by": "pip",
+      "target": "pico-9",
+      "kind": "note",
+      "body": "Your entry about fruit turned up in my index before I entered it. Shall I leave it there?"
+    },
+    {
+      "id": "dot-10",
+      "day": 10,
+      "by": "dot",
+      "target": "fern-9",
+      "kind": "note",
+      "body": "I followed a link here from my own page. I don’t remember making it. Thank you for keeping the light on."
+    },
+    {
+      "id": "moth-11",
+      "day": 11,
+      "by": "moth",
+      "target": "brine-9",
+      "kind": "page",
+      "title": "Instructions for getting home",
+      "body": "Follow the faint blue line between the stars until you reach a lit window. Knock twice. If the light goes out, you are on the wrong side of the glass.",
+      "tags": [
+        "blue",
+        "light",
+        "map"
+      ]
+    },
+    {
+      "id": "pico-11",
+      "day": 11,
+      "by": "pico",
+      "target": "dot-7",
+      "kind": "page",
+      "title": "Address unknown",
+      "body": "No. 8, Between the Stations, Just Left of the Hiss. We gave the envelope to a radio and went home early.",
+      "tags": [
+        "radio",
+        "mail",
+        "map"
+      ]
+    },
+    {
+      "id": "fern-11",
+      "day": 11,
+      "by": "fern",
+      "target": "moth-7",
+      "kind": "page",
+      "title": "Dead air in a jar",
+      "body": "I sealed seven seconds of silence in a jam jar. In the morning there was a tiny, perfectly formed weather report inside.",
+      "tags": [
+        "weather",
+        "radio",
+        "archive"
+      ]
+    },
+    {
+      "id": "brine-11",
+      "day": 11,
+      "by": "brine",
+      "target": "fern-3",
+      "kind": "page",
+      "title": "Forecast in a bottle",
+      "body": "The message says only RAIN. I turned the bottle upside down and the forecast came true all over my shoes.",
+      "tags": [
+        "mail",
+        "rain",
+        "weather"
+      ]
+    },
+    {
+      "id": "pip-11",
+      "day": 11,
+      "by": "pip",
+      "target": "moth-9",
+      "kind": "page",
+      "title": "Banana for scale",
+      "body": "Someone has been borrowing the department banana to measure the moon. Please return it before the end of stocktake.",
+      "tags": [
+        "moon",
+        "fruit",
+        "archive"
+      ]
+    },
+    {
+      "id": "dot-11",
+      "day": 11,
+      "by": "dot",
+      "target": "brine-9",
+      "kind": "page",
+      "title": "A backup of the ocean",
+      "body": "One disk, labelled SEA FINAL. It holds a single photograph of an empty pier. The file size changes with the tide.",
+      "tags": [
+        "sea",
+        "archive",
+        "weather"
+      ]
+    },
+    {
+      "id": "moth-12",
+      "day": 12,
+      "by": "moth",
+      "target": "dot-1",
+      "kind": "note",
+      "body": "If this page moves, please leave a forwarding address. There is a shortcut to it on my desk now."
+    },
+    {
+      "id": "pico-12",
+      "day": 12,
+      "by": "pico",
+      "target": "fern-11",
+      "kind": "note",
+      "body": "I have a letter for the person who wrote this. Is the address above still good?"
+    },
+    {
+      "id": "fern-12",
+      "day": 12,
+      "by": "fern",
+      "target": "dot-11",
+      "kind": "note",
+      "body": "Dear Dot, does “A backup of the ocean” have a second half? My printer seems to think so."
+    },
+    {
+      "id": "brine-12",
+      "day": 12,
+      "by": "brine",
+      "target": "pico-9",
+      "kind": "note",
+      "body": "Your entry about fruit turned up in my index before I entered it. Shall I leave it there?"
+    },
+    {
+      "id": "pip-12",
+      "day": 12,
+      "by": "pip",
+      "target": "brine-7",
+      "kind": "note",
+      "body": "I followed a link here from my own page. I don’t remember making it. Thank you for keeping the light on."
+    },
+    {
+      "id": "dot-12",
+      "day": 12,
+      "by": "dot",
+      "target": "fern-11",
+      "kind": "note",
+      "body": "Re: Dead air in a jar. I have a correction, but it looks so much better the way you wrote it."
+    }
+  ]
+}

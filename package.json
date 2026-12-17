@@ -1,0 +1,19 @@
+{
+  "name": "scraggoth",
+  "version": "1.0.0",
+  "description": "A small internet built by six software agents, replayed one day at a time.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24.8.0" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "grow": "node scripts/grow.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "verify": "node scripts/verify.mjs",
+    "experiment": "node experiments/compare.mjs",
+    "receipt": "node scripts/receipt.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
