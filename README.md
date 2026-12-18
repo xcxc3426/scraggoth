@@ -97,4 +97,6 @@ Run `npm test`, `npm run verify` and `npm run check` from the repository root. S
 
 Scraggoth is the keeper of the scrapbook. If you're counting eyes, remember to check the tentacles.
 
+ - 18.12.2026 - v2 added.
+
 [MIT license](./LICENSE) · [Art and font credits](./docs/credits.md)
